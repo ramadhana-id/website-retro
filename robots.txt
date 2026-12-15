@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap mengikuti URL live GitHub Pages. Bila pakai domain resmi, ganti baris di bawah.
+Sitemap: https://ramadhana-id.github.io/website-retro/sitemap.xml
