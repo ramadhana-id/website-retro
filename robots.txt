@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# PLACEHOLDER: ganti https://retrogroup.id/ dengan domain resmi setelah deployment
-Sitemap: https://retrogroup.id/sitemap.xml
